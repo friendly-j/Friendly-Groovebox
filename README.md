@@ -4,7 +4,7 @@
 
 This repository contains the Friendly Groovebox overlay as a standalone project. It applies to a disposable checkout of the pinned upstream Sillage source; it does not contain or redistribute the complete Sillage firmware.
 
-GPL-3.0-only. Overlay for [Sillage 3.9.1](https://github.com/lelacnoir-lab/Sillage/tree/c8c65afbbe1fd0b159a6b2cebef59c7569a4928b) by T-TAURI, derived from Skiff and Felucca. Keep upstream attribution, licence files and asset credits. Only use a disposable checkout. The original diagnostics in this repository remain separate.
+GPL-3.0-only. Overlay for [Sillage 3.9.1](https://github.com/lelacnoir-lab/Sillage/tree/c8c65afbbe1fd0b159a6b2cebef59c7569a4928b) by T-TAURI, derived from Skiff and Felucca. Keep upstream attribution, licence files and asset credits. Only apply this overlay to a disposable checkout. It does not modify the upstream Sillage repository.
 
 ## LIVE and FULL
 
