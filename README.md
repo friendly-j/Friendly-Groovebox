@@ -139,7 +139,7 @@ Under DISPLAY → PALETTE choose BLUE / RED (default), MINT / PLUM or LILAC / RU
 
 For an acoustic kit, select DRUMS → STUDIO DRY. Both boards use eight built-in [Virtuosity Drums recordings](https://github.com/lelacnoir-lab/Sillage/blob/c8c65afbbe1fd0b159a6b2cebef59c7569a4928b/assets/studio-dry/ATTRIBUTION.md). The third sound is a flam and the last is ride bell.
 
-Optional Live Room uses eight other CC0 takes from the [same session](https://github.com/sfzinstruments/virtuosity_drums/tree/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc). Download LiveRoom-acoustic-kit from Actions and listen to Preview.wav. It includes WAVs, a user bank, source credits and transfer instructions. Use an empty USR slot only. Hardware upload remains untested. To regenerate on Linux with SoX and FLAC support, run `python3 ../Friendly-Groovebox/livekit.py` from inside the pinned Sillage checkout (adjust the sibling directory name if needed).
+Optional Live Room uses eight other CC0 takes from the [same session](https://github.com/sfzinstruments/virtuosity_drums/tree/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc). The optional bank can be generated with `livekit.py`; it creates WAV previews, user-bank files, source credits and transfer instructions. Generated bank files are not committed to this repository. Use an empty USR slot only. Hardware upload remains untested. To regenerate on Linux with SoX and FLAC support, run `python3 ../Friendly-Groovebox/livekit.py` from inside the pinned Sillage checkout (adjust the sibling directory name if needed).
 
 ## Reproduce the panel tests
 
