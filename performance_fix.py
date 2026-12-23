@@ -138,17 +138,17 @@ static void live_controls(void){
     char pat[4]={(char)('A'+live_pattern(song.sel)),0,0,0};
     if(user_staged(song.sel)){pat[1]='>';pat[2]=(char)('A'+bank_next(song.sel));}
     const char *values[]={swing,muted?"MUTE":solo?"SOLO":"ON",pat,steps};
-    cv_begin(240,40,T_BG);
+    cv_begin(240,30,T_BG);
     for(int i=0;i<4;i++){
         int x=i*60;
         uint16_t bg=T_SURF,ink=T_THEME;
         if(i==1&&muted){bg=RGB(175,12,36);ink=0xffff;}
         if(i==1&&solo&&!muted){bg=RGB(255,216,16);ink=0;}
-        cv_rect(x,2,59,38,bg);
-        cv_text_in(x,3+CAP_IN(S,14),59,&AF_S,titles[i],bg==T_SURF?T_TEXT:ink,bg);
-        cv_text_in(x,17+CAP_IN(M,21),59,&AF_M,values[i],ink,bg);
+        cv_rect(x,1,59,28,bg);
+        cv_text_in(x,2+CAP_IN(S,12),59,&AF_S,titles[i],bg==T_SURF?T_TEXT:ink,bg);
+        cv_text_in(x,11+CAP_IN(M,18),59,&AF_M,values[i],ink,bg);
     }
-    cv_blit(0,200);
+    cv_blit(0,210);
 }
 static void graph_tracks(void){track_rows(0,8,17);}
 '''

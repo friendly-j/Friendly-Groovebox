@@ -106,5 +106,6 @@ change("ui_graph.c","static int16_t snap[SCOPE_N];",None,"int16_t *const snap=gr
 exec(Path(__file__).with_name("panel.py").read_text())
 exec(Path(__file__).with_name("performance.py").read_text())
 exec(Path(__file__).with_name("stage.py").read_text())
+exec(Path(__file__).with_name("performance_fix.py").read_text())
 for path,content in edits.items():
     path.write_bytes(content.encode())
